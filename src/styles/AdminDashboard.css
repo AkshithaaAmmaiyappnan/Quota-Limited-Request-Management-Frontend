@@ -1,0 +1,300 @@
+
+.admin-container {
+    min-height: 100vh;
+    background: #f1f5f9;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: #172554;
+    color: white;
+}
+
+.admin-header h2 {
+    margin: 0;
+    font-size: 21px;
+}
+
+.admin-header p {
+    margin: 5px 0 0;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.admin-header button {
+    padding: 10px 20px;
+    border: 1px solid white;
+    border-radius: 7px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.admin-header button:hover {
+    background: white;
+    color: #172554;
+}
+
+.admin-content {
+    max-width: 1400px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+.admin-content > h1 {
+    margin-bottom: 5px;
+    color: #0f172a;
+}
+
+.admin-subtitle {
+    color: #64748b;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.admin-stat-card {
+    padding: 24px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.06);
+}
+
+.admin-stat-card h3 {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.admin-stat-card p {
+    margin: 15px 0 0;
+    color: #1e40af;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.admin-panel {
+    margin-top: 25px;
+    padding: 28px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.06);
+}
+
+.admin-panel h2 {
+    margin-top: 0;
+    margin-bottom: 22px;
+    color: #0f172a;
+    font-size: 20px;
+}
+
+.quota-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-items: center;
+}
+
+.quota-form label {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.quota-form input,
+.quota-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: white;
+    font-size: 14px;
+}
+
+.quota-form button {
+    grid-column: 1 / -1;
+    width: fit-content;
+    margin-top: 8px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 7px;
+    background: #1e40af;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.quota-form button:hover {
+    background: #1e3a8a;
+}
+
+.quota-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin-panel table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-panel th,
+.admin-panel td {
+    padding: 14px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 13px;
+}
+
+.admin-panel th {
+    background: #f8fafc;
+    color: #475569;
+    white-space: nowrap;
+}
+
+.admin-panel td {
+    color: #334155;
+}
+
+.admin-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.admin-status.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.admin-status.approved {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.admin-status.rejected {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.admin-status.cancelled {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 6px;
+}
+
+.action-buttons button,
+.cancel-btn {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.approve-btn {
+    background: #15803d;
+}
+
+.reject-btn {
+    background: #dc2626;
+}
+
+.cancel-btn {
+    background: #64748b;
+}
+
+.action-buttons button:hover,
+.cancel-btn:hover {
+    opacity: 0.85;
+}
+
+.admin-empty {
+    padding: 25px !important;
+    color: #64748b !important;
+    text-align: center;
+}
+
+.report-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.report-heading input {
+    width: 120px;
+    padding: 9px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+}
+
+.admin-error,
+.admin-success {
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.admin-error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.admin-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+@media (max-width: 850px) {
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-header {
+        padding: 18px;
+    }
+
+    .admin-content {
+        padding: 25px 15px;
+    }
+
+    .admin-panel {
+        padding: 18px;
+    }
+
+    .quota-form {
+        grid-template-columns: 1fr;
+    }
+
+    .quota-form button {
+        grid-column: 1;
+    }
+
+    .report-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
