@@ -1,16 +1,86 @@
-# React + Vite
+# Quota Limited Request Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+The Quota Limited Request Management System is a full-stack web application designed to manage user requests with yearly quota restrictions.
 
-Currently, two official plugins are available:
+The system provides two roles:
+- **USER:** Register, log in, view available quota, submit requests and track request status.
+- **ADMIN:** Manage users, assign yearly quotas, approve or reject requests, cancel approved requests and view yearly usage reports.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+### Frontend
+- React.js
+- Vite
+- React Router DOM
+- HTML
+- CSS
+- JavaScript
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- bcryptjs
 
-## Expanding the ESLint configuration
+### Deployment
+- Frontend: Vercel
+- Backend: Render
+- Database: MongoDB Atlas
+- Version Control: Git and GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Main Features
+1. User registration and authentication.
+2. Role-based access control.
+3. Yearly quota management.
+4. Request submission and tracking.
+5. Admin approval and rejection.
+6. Request cancellation.
+7. Automatic quota restoration when applicable.
+8. Yearly usage reports.
+9. Secure password hashing and token-based authentication.
+
+## Live Application
+
+Frontend: https://quota-limited-request-management-fr.vercel.app
+
+Backend API: https://quota-request-management-system.onrender.com
+
+## GitHub Repositories
+
+Frontend: https://github.com/AkshithaaAmmaiyappan/Quota-Limited-Request-Management-Frontend
+
+Backend: https://github.com/AkshithaaAmmaiyappan/Quota-Limited-request-management-system
+
+## Local Setup
+
+### Frontend
+```bash
+git clone https://github.com/AkshithaaAmmaiyappan/Quota-Limited-Request-Management-Frontend.git
+cd Quota-Limited-Request-Management-Frontend
+npm install
+npm run dev
+```
+
+### Backend
+```bash
+git clone https://github.com/AkshithaaAmmaiyappan/Quota-Limited-request-management-system.git
+cd Quota-Limited-request-management-system
+npm install
+npm run dev
+```
+
+Configure the required environment variables using the backend `.env.example` file. Never commit your actual `.env` file or credentials.
+
+## Testing
+- Backend automated tests: 14 tests passed.
+- Frontend production build: successful.
+- User registration and login: tested.
+- Admin login and quota assignment: tested.
+- Request submission and approval: tested.
+- Request rejection and cancellation: tested locally.
+
+## Conclusion
+The system provides a centralized platform for managing requests and yearly quotas with separate USER and ADMIN functionalities. It improves request tracking, quota monitoring and administrative control.
