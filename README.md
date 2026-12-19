@@ -50,15 +50,15 @@ Backend API: https://quota-request-management-system.onrender.com
 
 ## GitHub Repositories
 
-Frontend: https://github.com/AkshithaaAmmaiyappan/Quota-Limited-Request-Management-Frontend
+Frontend: https://github.com/AkshithaaAmmaiyappnan/Quota-Limited-Request-Management-Frontend
 
-Backend: https://github.com/AkshithaaAmmaiyappan/Quota-Limited-request-management-system
+Backend: https://github.com/AkshithaaAmmaiyappnan/Quota-Limited-request-management-system
 
 ## Local Setup
 
 ### Frontend
 ```bash
-git clone https://github.com/AkshithaaAmmaiyappan/Quota-Limited-Request-Management-Frontend.git
+git clone https://github.com/AkshithaaAmmaiyappnan/Quota-Limited-Request-Management-Frontend.git
 cd Quota-Limited-Request-Management-Frontend
 npm install
 npm run dev
@@ -66,7 +66,7 @@ npm run dev
 
 ### Backend
 ```bash
-git clone https://github.com/AkshithaaAmmaiyappan/Quota-Limited-request-management-system.git
+git clone https://github.com/AkshithaaAmmaiyappnan/Quota-Limited-request-management-system.git
 cd Quota-Limited-request-management-system
 npm install
 npm run dev
